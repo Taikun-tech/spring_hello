@@ -8,6 +8,6 @@ public class Hello {
     
 	@RequestMapping("/hello")
 	public String home(){
-		return "Hello SpringBoot!";
+		return "Hello SpringBoot From TestBranch!";
 	}
 }
